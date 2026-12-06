@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use the velocity-error-based weighted least-squares pressure reconstruction method, please cite the paper below."
+type: software
+title: FlowAnalysisToolkit
+authors:
+  - given-names: Jiacheng
+    family-names: Zhang
+abstract: >-
+  A Python toolkit for reconstructing pressure from velocity measurements on
+  masked 2D and 3D grids. It includes finite-difference operators, least-squares
+  and Poisson pressure solvers, and tutorials for synthetic flows and 4D flow MRI.
+license: MIT
+preferred-citation:
+  type: article
+  title: "4D Flow MRI Pressure Estimation Using Velocity Measurement-Error-Based Weighted Least-Squares"
+  authors:
+    - given-names: Jiacheng
+      family-names: Zhang
+    - given-names: Melissa C.
+      family-names: Brindise
+    - given-names: Sean
+      family-names: Rothenberger
+    - given-names: Susanne
+      family-names: Schnell
+    - given-names: Michael
+      family-names: Markl
+    - given-names: David
+      family-names: Saloner
+    - given-names: Vitaliy L.
+      family-names: Rayz
+    - given-names: Pavlos P.
+      family-names: Vlachos
+  journal: IEEE Transactions on Medical Imaging
+  year: 2020
+  volume: 39
+  issue: 5
+  start: 1668
+  end: 1680
+  doi: 10.1109/TMI.2019.2954697

@@ -1,0 +1,40 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.pyc
+
+# environment variables
+.env
+
+# Virtual environments
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checker
+.mypy_cache/
+.pyre/
+
+# Linter
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Local release preparation notes
+/docs/code-review-2026-11.md
+/docs/public-release-checklist.md

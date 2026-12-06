@@ -1,0 +1,11 @@
+# FlowAnalysisToolkit runtime and test requirements
+numpy
+scipy
+pytest
+jupyter
+ipykernel
+matplotlib
+pyvista
+pyvista-zstd
+tqdm
+scikit-image
